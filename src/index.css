@@ -1,51 +1,69 @@
 @import "tailwindcss";
+@import url('https://googleapis.com');
 
 /* === DESIGN-TOKENS:START (do not edit manually) === */
 @theme inline {
-  --color-semantic-bg-canvas: var(--color-semantic-bg-canvas);
-  --color-semantic-bg-surface-subtle: var(--color-semantic-bg-surface-subtle);
-  --color-semantic-bg-surface-hero: var(--color-semantic-bg-surface-hero);
-  --color-semantic-bg-surface-footer: var(--color-semantic-bg-surface-footer);
-  --color-semantic-text-heading: var(--color-semantic-text-heading);
-  --color-semantic-text-body: var(--color-semantic-text-body);
-  --color-semantic-text-inverse: var(--color-semantic-text-inverse);
-  --color-semantic-text-accent: var(--color-semantic-text-accent);
-  --color-semantic-brand-primary: var(--color-semantic-brand-primary);
-  --color-semantic-brand-primary-hover: var(--color-semantic-brand-primary-hover);
-  --color-semantic-brand-highlight: var(--color-semantic-brand-highlight);
-  --color-semantic-border-subtle: var(--color-semantic-border-subtle);
-  --color-semantic-border-accent: var(--color-semantic-border-accent);
+  --color-brand-amber-400: #fbbf24;
+  --color-brand-orange-500: #f97316;
+  --color-brand-orange-600: #ea580c;
+  --color-neutral-white: #ffffff;
+  --color-neutral-gray-50: #f8fafc;
+  --color-neutral-gray-200: #e5e7eb;
+  --color-neutral-gray-500: #6b7280;
+  --color-neutral-charcoal-900: #1f1f24;
+  --color-neutral-slate-950: #0f172a;
+  --color-accent-purple-950: #3b334e;
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-pill: 9999px;
+  --spacing-card-gap: 24px;
+  --spacing-section-y: 80px;
+  --color-bg-canvas: var(--bg-canvas);
+  --color-bg-surface-subtle: var(--bg-surface-subtle);
+  --color-bg-surface-hero: var(--bg-surface-hero);
+  --color-bg-surface-footer: var(--bg-surface-footer);
+  --color-text-heading: var(--text-heading);
+  --color-text-body: var(--text-body);
+  --color-text-inverse: var(--text-inverse);
+  --color-text-accent: var(--text-accent);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-hover: var(--brand-primary-hover);
+  --color-brand-highlight: var(--brand-highlight);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-accent: var(--border-accent);
 }
 
 :root, .light {
-  --color-semantic-bg-canvas: var(--color-neutral-white);
-  --color-semantic-bg-surface-subtle: var(--color-neutral-gray-50);
-  --color-semantic-bg-surface-hero: var(--color-neutral-charcoal-900);
-  --color-semantic-bg-surface-footer: var(--color-accent-purple-950);
-  --color-semantic-text-heading: var(--color-neutral-slate-950);
-  --color-semantic-text-body: var(--color-neutral-gray-50);
-  --color-semantic-text-inverse: var(--color-neutral-white);
-  --color-semantic-text-accent: var(--color-brand-orange-500);
-  --color-semantic-brand-primary: var(--color-brand-orange-500);
-  --color-semantic-brand-primary-hover: var(--color-brand-orange-500);
-  --color-semantic-brand-highlight: var(--color-brand-amber-400);
-  --color-semantic-border-subtle: var(--color-neutral-gray-200);
-  --color-semantic-border-accent: var(--color-brand-orange-500);
+  --bg-canvas: var(--color-neutral-white);
+  --bg-surface-subtle: var(--color-neutral-gray-50);
+  --bg-surface-hero: var(--color-neutral-charcoal-900);
+  --bg-surface-footer: var(--color-accent-purple-950);
+  --text-heading: var(--color-neutral-slate-950);
+  --text-body: var(--color-neutral-gray-500);
+  --text-inverse: var(--color-neutral-white);
+  --text-accent: var(--color-brand-orange-500);
+  --brand-primary: var(--color-brand-orange-500);
+  --brand-primary-hover: var(--color-brand-orange-500);
+  --brand-highlight: var(--color-brand-amber-400);
+  --border-subtle: var(--color-neutral-gray-200);
+  --border-accent: var(--color-brand-orange-500);
 }
 
 .dark, .dark-theme {
-  --color-semantic-bg-canvas: var(--color-neutral-slate-950);
-  --color-semantic-bg-surface-subtle: var(--color-neutral-charcoal-900);
-  --color-semantic-bg-surface-hero: var(--color-neutral-charcoal-900);
-  --color-semantic-bg-surface-footer: var(--color-accent-purple-950);
-  --color-semantic-text-heading: var(--color-neutral-white);
-  --color-semantic-text-body: var(--color-neutral-gray-200);
-  --color-semantic-text-inverse: var(--color-neutral-white);
-  --color-semantic-text-accent: var(--color-brand-orange-500);
-  --color-semantic-brand-primary: var(--color-brand-orange-600);
-  --color-semantic-brand-primary-hover: var(--color-brand-orange-500);
-  --color-semantic-brand-highlight: var(--color-brand-amber-400);
-  --color-semantic-border-subtle: var(--color-neutral-charcoal-900);
-  --color-semantic-border-accent: var(--color-brand-orange-500);
+  --bg-canvas: var(--color-neutral-slate-950);
+  --bg-surface-subtle: var(--color-neutral-charcoal-900);
+  --bg-surface-hero: var(--color-neutral-charcoal-900);
+  --bg-surface-footer: var(--color-accent-purple-950);
+  --text-heading: var(--color-neutral-white);
+  --text-body: var(--color-neutral-gray-200);
+  --text-inverse: var(--color-neutral-white);
+  --text-accent: var(--color-brand-orange-500);
+  --brand-primary: var(--color-brand-orange-600);
+  --brand-primary-hover: var(--color-brand-orange-500);
+  --brand-highlight: var(--color-brand-amber-400);
+  --border-subtle: var(--color-neutral-charcoal-900);
+  --border-accent: var(--color-brand-orange-500);
 }
 /* === DESIGN-TOKENS:END === */
