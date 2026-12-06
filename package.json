@@ -4,11 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "tokens": "node ../design-tokens/build-tokens.js phlox-construction",
     "dev": "npm run tokens && vite",
-    "build": "npm run tokens && vite build",
-    "lint": "oxlint",
-    "preview": "vite preview",
-    "tokens": "node ../design-tokens/build-tokens.js phlox-construction"
+    "build": "vite build"
   },
   "dependencies": {
     "lucide-react": "^1.88.0",
