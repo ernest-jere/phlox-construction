@@ -61,21 +61,21 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Right Visual Column with Golden Brand Highlight Circle */}
+                {/* Right Visual Column with Golden Brand Highlight Circle */}
         <div className="lg:col-span-6 flex justify-center lg:justify-end relative">
-          <div className="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center">
+          <div className="relative w-72 h-80 sm:w-96 sm:h-[26rem] flex items-end justify-center">
             {/* Golden Amber Backdrop Circle from Figma Token */}
-            <div className="w-64 h-64 sm:w-84 sm:h-84 rounded-pill bg-brand-highlight shadow-2xl" />
+            <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-pill bg-brand-highlight shadow-2xl mb-4" />
 
-            {/* Engineer Portrait */}
+            {/* Cutout Engineer Portrait (Rises naturally over the circle without clipping head/shoulders) */}
             <img
               src={SiteHero}
               alt="Site Engineer Reviewing Blueprints"
-              className="absolute inset-0 w-full h-full object-cover rounded-pill border-4 border-bg-surface-hero shadow-xl"
+              className="absolute bottom-4 w-72 sm:w-88 h-auto max-h-full object-contain object-bottom drop-shadow-2xl pointer-events-none"
             />
 
             {/* Floating Project Stat Badge */}
-            <div className="absolute -bottom-3 -left-2 sm:left-2 px-4 py-3 rounded-sm bg-bg-canvas text-text-heading shadow-xl border-l-4 border-border-accent">
+            <div className="absolute bottom-1 -left-2 sm:left-0 z-10 px-4 py-3 rounded-sm bg-bg-canvas text-text-heading shadow-xl border-l-4 border-border-accent">
               <p className="font-heading text-lg font-extrabold leading-none">25+ Years</p>
               <p className="text-[11px] text-text-body font-medium mt-1">
                 Industrial Excellence
