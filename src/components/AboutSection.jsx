@@ -35,7 +35,7 @@ export default function AboutSection() {
           <div className="flex items-center gap-3">
             <span className="w-8 h-0.5 bg-brand-primary" />
             <span className="text-xs font-bold uppercase tracking-widest text-text-accent">
-              About Phlox Group
+              About Sandless Group
             </span>
           </div>
 
@@ -44,7 +44,7 @@ export default function AboutSection() {
           </h2>
 
           <p className="font-body text-sm sm:text-base text-text-body leading-relaxed">
-            From large-scale commercial towers to heavy civil infrastructure, Phlox Group combines
+            From large-scale commercial towers to heavy civil infrastructure, Sandless Group combines
             modern BIM engineering with disciplined on-site project management to deliver complex
             builds on schedule and within budget.
           </p>

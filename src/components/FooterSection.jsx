@@ -21,7 +21,7 @@ export default function FooterSection() {
         <div className="space-y-4">
           <div className="flex items-center gap-2.5">
             <span className="font-heading text-xl font-extrabold text-text-heading">
-              Phlox
+              Sandless
             </span>
             <span className="h-4 w-0.5 bg-brand-primary" />
             <span className="text-[11px] font-bold uppercase tracking-widest text-text-body">
@@ -84,8 +84,8 @@ export default function FooterSection() {
             Contact Us
           </h4>
           <ul className="space-y-2.5 text-xs">
-            <li>Contact@PhloxGroup.com</li>
-            <li>Info@PhloxConstruction.com</li>
+            <li>Contact@SandlessGroup.com</li>
+            <li>Info@SandlessConstruction.com</li>
             <li>14 Industrial Park, Sandton</li>
             <li>+27 (0)11 555 0194</li>
           </ul>
@@ -132,7 +132,7 @@ export default function FooterSection() {
 
       {/* Bottom Purple Copyright Bar */}
       <div className="bg-bg-surface-footer text-text-inverse/80 py-5 px-6 text-center text-xs">
-        &copy; {new Date().getFullYear()} Phlox Construction Group. All Rights Reserved.
+        &copy; {new Date().getFullYear()} Sandless Construction Group. All Rights Reserved.
       </div>
     </footer>
   );

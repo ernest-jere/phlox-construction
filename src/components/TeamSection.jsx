@@ -46,7 +46,7 @@ export default function TeamSection() {
             </span>
           </div>
           <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-text-heading leading-tight">
-            Meet With Phlox Team Member
+            Meet With Sandless Team Member
           </h2>
         </div>
 

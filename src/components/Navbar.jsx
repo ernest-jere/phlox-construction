@@ -19,7 +19,7 @@ export default function Navbar({ darkMode, onToggleTheme }) {
         {/* Brand Wordmark */}
         <a href="#home" className="flex items-center gap-2.5">
           <span className="font-heading text-2xl font-extrabold tracking-tight text-text-inverse">
-            Phlox
+            Sandless
           </span>
           <span className="h-5 w-0.5 bg-brand-primary" />
           <span className="text-xs font-semibold uppercase tracking-widest text-neutral-gray-200">
